@@ -1,0 +1,11 @@
+path: /workspace/workspace/projects/data/processed
+train: images/train
+val: images/val
+test: images/test
+nc: 4
+names:
+  0: glioma
+  1: Meningioma
+  2: No_Tumor
+  3: Pituitary
+
